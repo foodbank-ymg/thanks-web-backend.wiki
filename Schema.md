@@ -1,41 +1,47 @@
 # managers
 
 管理者。フードバンク山口の運営者（個人）。
+管理者LINEアカウントのフォローからレコードが作成/更新される。
 
 ドキュメントIDも`id`とする。
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | managerID |  |
-| lineId | string | LINEID |  |
-| name | string | 氏名 |  |
-| status | string | 投稿削除 |  |
-| enable | boolean | true | followで名前登録完了時に |
-| createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 |  |
+| id | string | m-abcd | 管理者ID。`m-{ランダム文字列}`で決定。 |
+| lineId | string | U06ff368f15aee841221e41c4ece767a９ | LINEID |
+| name | string | 瀬川 | 氏名 |
+| status | string | 投稿削除中 | ステータス |
+| enable | boolean | true | 利用可否。followして名前登録完了でtrue, unfollow時はfalse |
+| createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
 
 # recipients
 
 食糧受給団体。子ども食堂など。
+別途スプレッドシートで管理しておき、レコードも手動で用意する。
 
-ドキュメントIDも`rid`とする。
+ドキュメントIDも`id`とする。
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| rid | string | r1000 |  |
-| name | string | 子供食堂防府 |  |
+| id | string | r-1000 | 食糧受給団体ID |
+| name | string | フードバンク山口 | 団体名 |
+| enable | boolean | true | 利用可否 |
+| createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
 
 # recipientMembers
 
 食糧受給団体に所属する個人。
+管理者LINEアカウントのフォローからレコードが作成/更新される。
 
-ドキュメントIDも`rmid`とする。
+ドキュメントIDも`id`とする。
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| name | string | 氏名 |  |
+| id | string | rm-abcd | 食糧受給団体運営者ID。`rm-{ランダム文字列}`で決定。 |
+| recipientId | string | r-1000 | 食糧受給団体ID。初回follow時に入力させて紐づける。 |
+| lineId | string | U2e895cd5524df946e924c9c5be624e61 | LINEID |
+| name | string | 原田 | 氏名 |
+| status | string | 投稿タイトル作成中 | ステータス |
+| enable | boolean | true | followで食糧受給団体ID確認/名前登録完了でtrue, unfollow時はfalse |
+| createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
 
 # posts
 
-食糧受給団体に所属する個人。
-
-ドキュメントIDも`pid`とする。
-| name | type | sample | note |
-| --- | --- | --- | --- |
-| name | string | 氏名 |  |
+TODO
