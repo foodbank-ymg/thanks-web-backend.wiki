@@ -32,7 +32,7 @@
 
 # recipientMembers
 
-食糧受給団体に所属する個人。
+食糧受給（団体）に所属する運営者個人。
 
 管理者LINEアカウントのフォローからレコードが作成/更新される。
 
@@ -40,7 +40,7 @@
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | rm-abcd | 食糧受給団体運営者ID。`rm-{ランダム文字列}`で決定。 |
+| id | string | rm-abcd | 食糧受給運営者ID。`rm-{ランダム文字列}`で決定。 |
 | recipientId | string | r-1000 | 食糧受給団体ID。初回follow時に入力させて紐づける。 |
 | lineId | string | U2e895cd5524df946e924c9c5be624e61 | LINEID |
 | name | string | 原田 | 氏名 |
