@@ -8,14 +8,14 @@
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | m-abcd | 管理者ID。`m-{ランダム文字列}`で決定。 |
+| id | string | m-XXXX | 管理者ID。`m-{ランダム文字列}`で決定。 |
 | lineId | string | U06ff368f15aee841221e41c4ece767a９ | LINEID |
 | name | string | 瀬川 | 氏名 |
 | status | string | 投稿削除中 | ステータス |
 | enable | boolean | true | 利用可否。followして名前登録完了でtrue, unfollow時はfalse |
 | createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
 
-# recipients
+# recipientGroups
 
 食糧受給団体。子ども食堂など。
 
@@ -25,12 +25,12 @@
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | r-1000 | 食糧受給団体ID |
-| name | string | フードバンク山口 | 団体名 |
+| id | string | rg-XXXX | 食糧受給団体ID |
+| name | string | 〇〇子供食堂 | 団体名 |
 | enable | boolean | true | 利用可否 |
 | createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
 
-# recipientMembers
+# recipients
 
 食糧受給（団体）に所属する運営者個人。
 
@@ -40,8 +40,8 @@
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | rm-abcd | 食糧受給運営者ID。`rm-{ランダム文字列}`で決定。 |
-| recipientId | string | r-1000 | 食糧受給団体ID。初回follow時に入力させて紐づける。 |
+| id | string | r-XXXX | 食糧受給運営者ID。`rm-{ランダム文字列}`で決定。 |
+| recipientGroupId | string | rg-XXXX | 食糧受給団体ID。初回follow時に入力させて紐づける。 |
 | lineId | string | U2e895cd5524df946e924c9c5be624e61 | LINEID |
 | name | string | 原田 | 氏名 |
 | status | string | 投稿タイトル作成中 | ステータス |
