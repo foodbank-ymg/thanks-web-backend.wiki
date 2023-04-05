@@ -17,7 +17,7 @@
 
 # recipientGroups
 
-食糧受給団体。子ども食堂など。
+受給団体。子ども食堂など。
 
 別途スプレッドシートで管理しておき、レコードも手動で用意する。
 
@@ -32,7 +32,7 @@
 
 # recipients
 
-食糧受給（団体）に所属する運営者個人。
+受給者。受給団体に所属/運営する人。（個人）
 
 管理者LINEアカウントのフォローからレコードが作成/更新される。
 
@@ -50,4 +50,17 @@
 
 # posts
 
-TODO
+投稿。
+
+| name | type | sample | note |
+| --- | --- | --- | --- |
+| id | string | p-YYmmdd-HHMMSS | 投稿ID。`p-{タイムスタンプ}`で決定。 |
+| recipientGroupId | string | rg-XXXX | 受給団体ID。 |
+| recipientId | string | r-XXXX | 受給者ID。 |
+| status | string | 下書き/レビュー/差し戻し/公開 | ステータス |
+| subject | string | 子供食堂からのお礼 | 主題、20文字以内（仮） |
+| body | string | かくかくしかじか | 本文、200文字以内（仮） |
+| images | array[string] | ["/p-YYmmdd-HHMMSS_AbCdEfGhIjKlMnOpQrStuVwXyz.jpg"] | GCSのパス配列（パスは投稿ID＋長いランダム文字列） |
+| feedback | string | 〇〇を修正してください | 差し戻し/削除した時の伝達メモ |
+| createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
+| publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
