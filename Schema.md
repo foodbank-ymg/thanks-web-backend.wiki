@@ -62,6 +62,7 @@
 | body | string | かくかくしかじか | 本文、200文字以内（仮） |
 | images | array[string] | ["/p-YYmmdd-HHMMSS_AbCdEfGhIjKlMnOpQrStuVwXyz.jpg"] | GCSのパス配列（パスは投稿ID＋長いランダム文字列） |
 | feedback | string | 〇〇を修正してください | 差し戻し/削除した時の伝達メモ |
+| isRecipientWorking | boolean | true | 作業中（完了前のフェーズ）のフラグ |
 | createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
 | publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
 
