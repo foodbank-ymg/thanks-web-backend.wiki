@@ -54,7 +54,7 @@
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | rg-XXXX-YYmmdd-HHMMSS | 投稿ID。`{受給団体ID}-{タイムスタンプ}`で決定。 |
+| id | string | rg-XXXX-２３0610-112233 | 投稿ID。`{受給団体ID}-{タイムスタンプ}`で決定。 |
 | recipientGroupId | string | rg-XXXX | 受給団体ID。 |
 | recipientId | string | r-XXXX | 受給者ID。 |
 | status | string | 後述↓ | 各種ステータス |
