@@ -54,9 +54,10 @@
 
 | name | type | sample | note |
 | --- | --- | --- | --- |
-| id | string | rg-XXXX-２３0610-112233 | 投稿ID。`{受給団体ID}-{タイムスタンプ}`で決定。 |
+| id | string | rg-XXXX-230610-112233 | 投稿ID。`{受給団体ID}-{タイムスタンプ}`で決定。 |
 | recipientGroupId | string | rg-XXXX | 受給団体ID。 |
 | recipientId | string | r-XXXX | 受給者ID。 |
+| approvedManagerId | string | m-XXXX | 投稿を承諾した管理者ID。 |
 | status | string | 後述↓ | 各種ステータス |
 | subject | string | 子供食堂からのお礼 | 主題、20文字以内（仮） |
 | body | string | かくかくしかじか | 本文、200文字以内（仮） |
