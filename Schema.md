@@ -56,6 +56,7 @@
 | --- | --- | --- | --- |
 | id | string | rg-XXXX-230610-112233 | 投稿ID。`{受給団体ID}-{タイムスタンプ}`で決定。 |
 | recipientGroupId | string | rg-XXXX | 受給団体ID。 |
+| recipientGroupName | string | 〇〇子供食堂 | 受給団体名。 |
 | recipientId | string | r-XXXX | 受給者ID。 |
 | approvedManagerId | string | m-XXXX | 投稿を承諾した管理者ID。 |
 | status | string | 後述↓ | 各種ステータス |
