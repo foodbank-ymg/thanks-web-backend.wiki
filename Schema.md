@@ -66,6 +66,7 @@
 | feedback | string | 〇〇を修正してください | 差し戻し/削除した時の伝達メモ |
 | isRecipientWorking | boolean | true | 作業中（完了前のフェーズ）のフラグ |
 | createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
+| approvedAt | timestamp | 2023年3月28日　15:15:00 UTC+9 | 承認日付 |
 | publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
 
 ## postsのstatus遷移
