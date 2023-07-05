@@ -1,3 +1,16 @@
+# stations
+拠点。フードバンク山口の県内の〇〇ステーションです。
+
+別途スプレッドシートで管理しておき、レコードも手動で用意する。
+
+ドキュメントIDも`id`とする。
+
+| name | type | sample | note |
+| --- | --- | --- | --- |
+| id | string | s-XXXX | 拠点ID。`s-{連番}`で決定。 |
+| name | string | 山口ST | 山口ステーションの略称を入れておく |
+| createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
+
 # managers
 
 管理者。フードバンク山口の運営者（個人）。
@@ -9,6 +22,7 @@
 | name | type | sample | note |
 | --- | --- | --- | --- |
 | id | string | m-XXXX | 管理者ID。`m-{ランダム文字列}`で決定。 |
+| stationId | string | s-XXXX | 所属する拠点ID。外部キーに相当。 |
 | lineId | string | U06ff368f15aee841221e41c4ece767a９ | LINEID |
 | name | string | 瀬川 | 氏名 |
 | status | string | 投稿削除中 | ステータス |
@@ -26,6 +40,7 @@
 | name | type | sample | note |
 | --- | --- | --- | --- |
 | id | string | rg-XXXX | 食糧受給団体ID |
+| stationId | string | s-XXXX | 所属する拠点ID。外部キーに相当。 |
 | name | string | 〇〇子供食堂 | 団体名 |
 | enable | boolean | true | 利用可否 |
 | createdAt | timestamp | 2023年1月26日　8:48:00 UTC+9 | 作成日付 |
@@ -41,6 +56,7 @@
 | name | type | sample | note |
 | --- | --- | --- | --- |
 | id | string | r-XXXX | 食糧受給運営者ID。`rm-{ランダム文字列}`で決定。 |
+| stationId | string | s-XXXX | 所属する拠点ID。外部キーに相当。 |
 | recipientGroupId | string | rg-XXXX | 食糧受給団体ID。初回follow時に入力させて紐づける。 |
 | lineId | string | U2e895cd5524df946e924c9c5be624e61 | LINEID |
 | name | string | 原田 | 氏名 |
@@ -55,6 +71,7 @@
 | name | type | sample | note |
 | --- | --- | --- | --- |
 | id | string | rg-XXXX-230610-112233 | 投稿ID。`{受給団体ID}-{タイムスタンプ}`で決定。 |
+| stationId | string | s-XXXX | 所属する拠点ID。外部キーに相当。 |
 | recipientGroupId | string | rg-XXXX | 受給団体ID。 |
 | recipientGroupName | string | 〇〇子供食堂 | 受給団体名。 |
 | recipientId | string | r-XXXX | 受給者ID。 |
