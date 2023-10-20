@@ -76,6 +76,7 @@
 | recipientGroupName | string | 〇〇子供食堂 | 受給団体名。 |
 | recipientId | string | r-XXXX | 受給者ID。 |
 | approvedManagerId | string | m-XXXX | 投稿を承諾した管理者ID。 |
+| rejectedManagerId | string | m-XXXX | 投稿を却下した管理者ID。 |
 | status | string | 後述↓ | 各種ステータス |
 | subject | string | 子供食堂からのお礼 | 主題、20文字以内（仮） |
 | body | string | かくかくしかじか | 本文、200文字以内（仮） |
@@ -84,6 +85,7 @@
 | isRecipientWorking | boolean | true | 作業中（完了前のフェーズ）のフラグ |
 | createdAt | timestamp | 2023年3月26日　8:48:00 UTC+9 | 作成日付 |
 | approvedAt | timestamp | 2023年3月28日　15:15:00 UTC+9 | 承認日付 |
+| rejectedAt | timestamp | 2023年3月28日　15:15:00 UTC+9 | 却下日付 |
 | publishedAt | timestamp | 2023年3月28日　15:20:00 UTC+9 | 公開日付 |
 
 ## postsのstatus遷移
